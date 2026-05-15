@@ -1,6 +1,9 @@
 # FINALS HANDS-ON QUIZ #2: Weather Finder Application
 
-Name:
-Section:
-GitHub Link: [LINK HERE]
-Deployed Link: [LINK HERE]
+Name: CAÑA, JAZMIN C.
+
+Section:BSIT- 2B
+
+GitHub Link: https://github.com/jaxzhh092005/h2.git
+
+Deployed Link: https://finals-hands-on-2.netlify.app/
